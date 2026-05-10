@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA - Tratos Culturais</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #0f4807;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #0f4807;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #0f4807;
+            font-weight: bold;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        .galeria {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .foto-item {
+            max-width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #0f4807;
+        }
+
+        .descricao {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .titulo-tratos {
+            color: #0f4807;
+            border-bottom: 3px solid #0f4807;
+            padding-bottom: 10px;
+        }
+
+        .galeria-tratos {
+            border-left: 5px solid #0f4807;
+        }
+
+        .foto-item {
+            border: 2px solid #0f4807;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html">Preparo de solo</a>
+    <a href="plantio_solo.html">Plantio de solo</a>
+    <a href="colheita_solo.html">Colheita de solo</a>
+    <a href="irrigacao_solo.html">Irrigação de solo</a>
+</nav>
+
+<main class="tratos-culturais">
+    <h2 class="titulo-tratos">Tratos Culturais</h2>
+    
+    <!-- SEÇÃO DE FOTOS -->
+    <div class="galeria galeria-tratos">
+        <h3>Galeria de Imagens - Tratos Culturais</h3>
+        <div class="fotos-container">
+            <img src="./imagensequipamentos/Cultivador 01 - Copia.jpg" alt="Cultivador em Operação" class="foto-item">
+            <img src="./imagensgrades/Gde niveladora.jpg" alt="Grade Niveladora" class="foto-item">
+            <img src="./imagensequipamentos/patrol 01.webp" alt="Patrol Agrícola" class="foto-item">
+        </div>
+    </div>
+    
+    <!-- SEÇÃO DE DESCRIÇÃO -->
+    <div class="descricao descricao-tratos">
+        <h3>Tratos Culturais</h3>
+        <p>Os tratos culturais compreendem todas as operações realizadas na lavoura após o plantio até a colheita. Incluem controle de plantas daninhas, adubação, irrigação e manejo fitossanitário.</p>
+        <p>Essas práticas são fundamentais para garantir o desenvolvimento adequado da cultura da cana-de-açúcar, maximizando a produtividade e qualidade da matéria-prima.</p>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA - Preparo de Solo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2b0458fe;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #2b0458fe;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #2b0458fe;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        .galeria {
+            margin: 30px 0;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        @media (min-width: 768px) {
+            .galeria {
+                padding: 20px;
+            }
+        }
+
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .foto-item {
+            max-width: 100%;
+            width: clamp(150px, 90vw, 200px);
+            height: auto;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #2b0458fe;
+        }
+
+        .descricao {
+            margin: 30px 0;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (min-width: 768px) {
+            .descricao {
+                padding: 20px;
+                max-width: 800px;
+            }
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .titulo-preparo {
+            color: #2b0458fe;
+            border-bottom: 3px solid #2b0458fe;
+            padding-bottom: 10px;
+            font-size: clamp(1.5em, 4vw, 2em);
+        }
+
+        .galeria-preparo {
+            border-left: 5px solid #2b0458fe;
+        }
+
+        .foto-item {
+            border: 2px solid #2b0458fe !important;
+        }
+
+        .conteudo-preparo {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 100%;
+            border-left: 5px solid #2b0458fe;
+        }
+
+        @media (min-width: 768px) {
+            .conteudo-preparo {
+                gap: 40px;
+                padding: 20px;
+                max-width: 1000px;
+            }
+        }
+
+        .conteudo-preparo img {
+            max-width: 100%;
+            width: clamp(200px, 100%, 300px);
+            height: auto;
+            aspect-ratio: 6/5;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #2b0458fe;
+            flex-shrink: 0;
+        }
+
+        .conteudo-preparo .descricao-text {
+            flex: 1;
+            text-align: left;
+            min-width: 0;
+        }
+
+        .conteudo-preparo .descricao-text h3 {
+            color: #2b0458fe;
+            font-size: clamp(1.2em, 3vw, 1.5em);
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .conteudo-preparo .descricao-text p {
+            line-height: 1.6;
+            color: #333;
+            font-size: clamp(0.9em, 2vw, 1em);
+            margin: 10px 0;
+        }
+
+        @media (max-width: 767px) {
+            .conteudo-preparo {
+                flex-direction: column;
+            }
+
+            .conteudo-preparo img {
+                width: 100%;
+                max-width: none;
+            }
+        }
+
+        .imagem-preparo {
+            max-width: 100%;
+            width: clamp(200px, 100%, 300px);
+            height: auto;
+            aspect-ratio: 6/5;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #2b0458fe;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html" class="active">Preparo de solo</a>
+    <a href="plantio_solo.html">Plantio de solo</a>
+    <a href="colheita_solo.html">Colheita de solo</a>
+    <a href="irrigacao_solo.html">Irrigação de solo</a>
+</nav>
+
+<main class="preparo-solo">
+    <h2 class="titulo-preparo">Preparo de Solo</h2>
+    
+    <!-- 1. GRADE NIVELADORA -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/Gde niveladora.jpg" alt="Grade Niveladora" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Grade Niveladora</h3>
+            <p>A grade niveladora é utilizada após o arado para desagregar e nivelar o solo. Ela reduz o tamanho dos torrões, distribui uniformemente os resíduos e cria uma camada firme para a germinação. A nivelação adequada é essencial para garantir uma profundidade de plantio uniforme.</p>
+            <p>Com múltiplos discos que trabalham em diferentes ângulos, a grade niveladora prepara o soil bed ideal para o plantio mecanizado de cana-de-açúcar, assegurando bom contato das mudas com o solo.</p>
+        </div>
+    </div>
+
+    <!-- 2. GRADE INTERMEDIÁRIA -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/Gde intermediaria.jpg" alt="Grade Intermediária" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Grade Intermediária</h3>
+            <p>A grade intermediária oferece uma ação entre a niveladora e a pesada, sendo versátil para diversos tipos de solo. Ela trabalha em profundidades medianas, promovendo desagregação eficiente e preparação adequada do leito de plantio.</p>
+            <p>Ideal para solos que necessitam de uma preparação mais suave que a grade pesada, mas mais intensa que apenas o nivelamento, a grade intermediária é fundamental em rotinas de preparo que buscam otimizar tempo e economia de combustível.</p>
+        </div>
+    </div>
+
+    <!-- 3. GRADE PESADA -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/Gde pesada.jpg" alt="Grade Pesada" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Grade Pesada</h3>
+            <p>A grade pesada é o equipamento mais agressivo no preparo do solo, responsável por trabalhar profundamente quando o solo está bastante compactado. Com discos maiores e maior peso, ela proporciona revolvimento intenso, incorporação profunda de resíduos e desagregação efetiva.</p>
+            <p>Geralmente utilizada após o arado em solos muito problemáticos, a grade pesada prepara a terra para as operações subsequentes, deixando-a em condições ótimas para o plantio de cana-de-açúcar.</p>
+        </div>
+    </div>
+
+    <!-- 4. SUBSOLADOR -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/Subsolador.jpg" alt="Subsolador" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Subsolador</h3>
+            <p>O subsolador é especializado em quebrar compactação profunda do solo, trabalhando em camadas abaixo do alcance do arado convencional (30-50 cm de profundidade). É fundamental em solos com problemas de compactação histórica, permitindo melhor desenvolvimento radicular das plantas.</p>
+            <p>Com uma estrutura robusta e dentes penetrantes, o subsolador desagrega sem trazer terra compactada para a superfície, mantendo a estrutura do solo e favorecendo a infiltração de água e crescimento das raízes da cana-de-açúcar.</p>
+        </div>
+    </div>
+
+    <!-- 5. ARADO -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/camo arado.avif" alt="Arado" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Solo</h3>
+            <p>O solo gradeado fica com a superfície revolvida, destorroada e nivelada, ideal para o plantio. Essa operação quebra torrões, incorpora restos culturais e calcário, além de aumentar a oxigenação. Geralmente, resulta em uma camada superior fofa (5-15 cm) e uniforme, pronta para semeadura, após o uso de grade niveladora ou aradora.</p>
+        </div>
+    </div>
+
+    <!-- 6. TRATORES 8R -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/tratores 8r.jpg" alt="Tratores 8R" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Tratores 8R - Potência para Preparo</h3>
+            <p>Os tratores 8 rodas (8R) são máquinas de alta potência, com mais de 200 cv, ideais para operações de preparo de solo em larga escala. A configuração de 8 rodas proporciona melhor distribuição de carga, reduzindo compactação do solo enquanto traz mais tração para equipamentos pesados.</p>
+            <p>Essenciais para operar grades pesadas, arados múltiplos e subsoladores, os tratores 8R garantem eficiência operacional e ritmo de trabalho na preparação de grandes áreas de solo para plantio de cana-de-açúcar, reduzindo o tempo total de preparo.</p>
+        </div>
+    </div>
+
+    <!-- 7. MOTONIVELADORA (PATROL) -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/patrol 4k.webp" alt="Motoniveladora (Patrol)" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Motoniveladora (Patrol)</h3>
+            <p>A motoniveladora é uma máquina essencial para o acabamento do preparo de solo, realizando nivelamento fino da superfície. Com sua lâmina de corte e moldagem, ela remove irregularidades, compacta o solo levemente e cria um leito de plantio uniforme e ideal para mecanização.</p>
+            <p>Na cana-de-açúcar, a motoniveladora garante profundidade uniforme de plantio, melhora a eficiência das colhedoras e reduz perdas. Seu sistema de articulação permite adaptação a diferentes terrenos e condições de solo.</p>
+        </div>
+    </div>
+
+    <!-- 8. INTERIOR DA MOTONIVELADORA (PATROL) -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/interior patrol.jpg" alt="Motoniveladora (Patrol)" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Interior da Motoniveladora (Patrol)</h3>
+            <p>O interior da cabine da motoniveladora é equipado com sistema de ar-condicionado, suspensão confortável do assento, excelente visibilidade para toda a máquina e controles hidráulicos precisos para a lâmina. A cabine oferece proteção acústica e ambiental, permitindo jornadas de trabalho mais confortáveis.</p>
+            <p>Sistemas modernos incluem monitoramento de altura e inclinação da lâmina, permitindo nivelamento automático e preciso, reduzindo fadiga do operador e garantindo qualidade superior do acabamento do solo.</p>
+        </div>
+    </div>
+
+    <!-- 9. PÁ CARREGADEIRA -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/pa carregadeira.avif" alt="Pá Carregadeira" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Pá Carregadeira</h3>
+            <p>A pá carregadeira é uma máquina versátil e poderosa utilizada para movimento de terra, limpeza de canais, compactação de aterros e carregamento de materiais. Com sua concha frontal, realiza escavação e transporte rápido de grandes volumes de material.</p>
+            <p>No preparo de solo para cana-de-açúcar, a pá carregadeira auxilia na remoção de obstáculos, construção de curvas de nível, drenagem e preparação do terreno. Sua versatilidade e poder a tornam equipamento indispensável em operações agícolas de grande escala.</p>
+        </div>
+
+    </div>
+
+         <!-- 9. PÁ CARREGADEIRA -->
+    <div class="conteudo-preparo">
+        <img src="./imagensgrades/escavadeira.jpg" alt="Escavadeira" class="imagem-preparo">
+        <div class="descricao-text">
+            <h3>Escavadeira</h3>
+            <p>Escavadeiras são máquinas pesadas essenciais na construção civil e agricultura para movimentação de terra, mineração e obras, com braços articulados e caçamba para escavação. No preparo de solo, são usadas para construção de canais de drenagem, limpeza de áreas e movimentação de grandes volumes de terra, facilitando a preparação do terreno para plantio.</p>
+        </div>
+    </div>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+</body>
+</html>

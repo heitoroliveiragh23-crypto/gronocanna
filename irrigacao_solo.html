@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA - Irrigação de Solo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #0084ff;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #0084ff;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #0084ff;
+            font-weight: bold;
+            color: #000;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        .galeria {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .foto-item {
+            max-width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid  #0084ff;
+        }
+
+        .descricao {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .conteudo-irrigacao {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .conteudo-irrigacao img {
+            max-width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #0084ff;
+        }
+
+        .conteudo-irrigacao .descricao-text {
+            flex: 1;
+            text-align: left;
+        }
+
+        .conteudo-irrigacao .descricao-text h3 {
+            color: #0084ff;
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        .titulo-irrigacao {
+            color: #0084ff;
+            border-bottom: 3px solid  #0084ff;
+            padding-bottom: 10px;
+        }
+
+        .conteudo-irrigacao .descricao-text p {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .conteudo-irrigacao {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+
+        .conteudo-irrigacao {
+            border-left: 5px solid #0084ff;
+        }
+
+        .foto-item {
+            border: 2px solid #0084ff;
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html">Preparo de solo</a>
+    <a href="plantio_solo.html">Plantio de solo</a>
+    <a href="colheita_solo.html">Colheita de solo</a>
+    <a href="irrigacao_solo.html" class="active">Irrigação de solo</a>
+</nav>
+
+<main class="irrigacao-solo">
+    <h2 class="titulo-irrigacao">Irrigação de Solo</h2>
+    
+    <!-- 1. ASPERSOR -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/aspersor.jpg" alt="Aspersor" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Aspersor</h3>
+            <p>O aspersor é um dispositivo fundamental nos sistemas de irrigação por aspersão. Ele distribui água em pequenas gotículas através do ar, simulando o efeito da chuva natural. Este sistema é ideal para culturas como cana-de-açúcar, proporcionando uma irrigação uniforme e controlada.</p>
+            <p>Os aspersores modernos oferecem excelente cobertura, reduzem perdas por evaporação e permitem fertirrigação eficiente, aumentando a produtividade da lavoura.</p>
+        </div>
+    </div>
+
+    <!-- 2. CARRETEL DE IRRIGAÇÃO -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/carretel 01.webp" alt="Carretel de Irrigação" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Carretel de Irrigação</h3>
+            <p>O carretel de irrigação é um equipamento móvel que enrola e desenrola tubulações de água de forma automática. Ele transporta o sistema de irrigação por toda a lavoura, otimizando o tempo de trabalho e garantindo que cada área receba a quantidade de água necessária.</p>
+            <p>Com comando motorizado e sistemas de controle automático, o carretel permite irrigação eficiente e economia de água, sendo essencial para grandes áreas de cultivo.</p>
+        </div>
+    </div>
+
+    <!-- 3. ENCODER -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/enconder 01.webp" alt="Encoder" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Sensor Encoder</h3>
+            <p>O sensor encoder é um dispositivo de posicionamento e monitoramento que rastreia a localização do carretel de irrigação na lavoura. Ele fornece informações precisas sobre a distância percorrida e a área já irrigada, permitindo controle automático do sistema.</p>
+            <p>Essencial para sistemas de irrigação moderna, o encoder garante precisão na aplicação de água e fertirrigação, otimizando recursos e aumentando a produtividade.</p>
+        </div>
+    </div>
+
+    <!-- 4. IRRIGAÇÃO COM ASPERSOR -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/irrigando aspersor.jpg" alt="Sistema de Irrigação em Funcionamento" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Sistema de Irrigação em Funcionamento</h3>
+            <p>A imagem mostra o sistema de irrigação em operação, com os aspersores distribuindo água uniformemente sobre a lavoura de cana-de-açúcar. O sistema cria uma cortina de água que fornece a umidade necessária para o crescimento ótimo das plantas.</p>
+            <p>Este tipo de irrigação é eficiente, controlada e permite a aplicação de fertirrigantes, garantindo o desenvolvimento adequado da cultura e maximizando a colheita.</p>
+        </div>
+    </div>
+
+    <!-- 5. MOTOBOMBA -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/motobomba.jpg" alt="Motobomba" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Motobomba</h3>
+            <p>A motobomba é o coração do sistema de irrigação. Ela bombeia água de fontes como poços, rios ou açudes até o sistema de distribuição. Disponível em diferentes potências e capacidades, a motobomba deve ser dimensionada conforme a área a irrigar e a vazão necessária.</p>
+            <p>As motobombas modernas oferecem alta eficiência energética, fácil manutenção e confiabilidade operacional, sendo investimento essencial para qualquer sistema de irrigação profissional.</p>
+        </div>
+    </div>
+
+    <!-- 6. TELA AGVIEW EM TRATOR -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/tela agview trator.png" alt="Tela AGVIEW em Trator" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Tela de Controle AGVIEW em Trator</h3>
+            <p>A tela AGVIEW é um sistema de monitoramento e controle instalado no trator que gerencia o sistema de irrigação em tempo real. Ela exibe informações sobre vazão, pressão, tempo de irrigação e dados de fertirrigação, permitindo ajustes precisos durante a operação.</p>
+            <p>Este sistema de automação aumenta a precisão da irrigação, reduz desperdícios de água e otimiza a aplicação de nutrientes, resultando em maior produtividade e sustentabilidade.</p>
+        </div>
+    </div>
+
+    <!-- 7. TELA DE BORDO -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/tela bordo.webp" alt="Tela de Bordo" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Tela de Controle de Bordo</h3>
+            <p>A tela de bordo é o painel de controle do carretel de irrigação, localizado junto ao equipamento. Ela permite o operador ativar/desativar o sistema, ajustar velocidade de deslocamento, monitorar o funcionamento em tempo real e receber alertas de falhas.</p>
+            <p>Interface intuitiva e robusta, projetada para ambiente agrícola, facilitando a operação do sistema de irrigação e garantindo eficiência máxima da aplicação de água.</p>
+        </div>
+    </div>
+
+    <!-- 8. TRATORES DE FERTILIZAÇÃO -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/tratores ferti.webp" alt="Tratores de Fertilização" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Tratores de Fertilização</h3>
+            <p>Os tratores de fertirrigação trabalham em conjunto com os sistemas de irrigação, realizando fertirrigação - aplicação de nutrientes via água de irrigação - aumentando a eficiência da nutrição das plantas.</p>
+            <p>Este sistema integrado otimiza o trabalho, reduz operações de campo e permite nutrição personalizada conforme as necessidades de cada área, maximizando a produção.</p>
+        </div>
+    </div>
+
+    <!-- 9. TUBOS DE FERTILIZAÇÃO -->
+    <div class="conteudo-irrigacao">
+        <img src="./imagenscarreteis/tubos ferti.jpg" alt="Tubos de Fertilização" class="imagem-irrigacao">
+        <div class="descricao-text">
+            <h3>Tubos e Sistema de Distribuição</h3>
+            <p>Os tubos de fertirrigação são componentes essenciais que transportam água e nutrientes da motobomba até os pontos de aplicação. Disponíveis em diferentes diâmetros e materiais, devem resistir à pressão do sistema e às propriedades químicas dos fertilizantes.</p>
+            <p>Um sistema bem dimensionado de tubulação garante distribuição uniforme de água e nutrientes, reduz perdas por vazamentos e assegura a longevidade do equipamento de irrigação.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+</body>
+</html>

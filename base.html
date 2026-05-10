@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #0f4807;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #0f4807;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #0f4807;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        /* SLIDER */
+        .slider {
+            position: relative;
+            max-width: 700px;
+            margin: 10px auto;
+        }
+
+        .slide {
+            display: none;
+            position: relative;
+        }
+
+        .slide img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .legenda {
+            position: absolute;
+            bottom: 10px;
+            width: 100%;
+            color: white;
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+
+        .prev, .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgb(7, 109, 24);
+            color: white;
+            border: none;
+            padding: 5px;
+            cursor: pointer;
+        }
+
+        .prev { left: 0; }
+        .next { right: 0; }
+
+        .fade {
+            animation: fade 0.8s;
+        }
+
+        @keyframes fade {
+            from { opacity: 0.4; }
+            to { opacity: 1; }
+        }
+
+        .slide-caption {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .slide-caption h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.5em;
+            color: #0f4807;
+        }
+
+        .slide-caption p {
+            margin: 0;
+            font-size: 1em;
+            line-height: 1.4;
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html">Preparo de solo</a>
+    <a href="plantio_solo.html">Plantio de solo</a>
+    <a href="colheita_solo.html">Colheita de solo</a>
+    <a href="irrigacao_solo.html">Irrigação de solo</a>
+</nav>
+
+<main>
+
+    <!-- SLIDER AQUI -->
+    <div class="slider">
+
+        <div class="slide fade">
+            <img src="./imagens/Uniport - Copia.jpg" alt="Sistema Uniport para Transbordo">
+            <div class="slide-caption">
+                <h3>Sistema Uniport</h3>
+                <p>Sistema automatizado de transbordo de cana-de-açúcar, otimizando o transporte entre colhedora e caminhão.</p>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="./imagens/caminhao calcario 01.jpg" alt="Caminhão de Calcário">
+            <div class="slide-caption">
+                <h3>Caminhão de Calcário</h3>
+                <p>Veículo especializado no transporte e distribuição de calcário para correção do solo na cultura da cana.</p>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="./imagens/Cultivador 01 - Copia.jpg" alt="Cultivador Agrícola">
+            <div class="slide-caption">
+                <h3>Cultivador</h3>
+                <p>Equipamento para preparo superficial do solo, ideal para controle de plantas daninhas e aeração.</p>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="./imagens/patrol 01.webp" alt="Patrol Agrícola">
+            <div class="slide-caption">
+                <h3>Patrol</h3>
+                <p>Veículo utilitário agrícola versátil, usado para transporte de pessoal e pequenos equipamentos em áreas rurais.</p>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="./imagens/plantadora 01.webp" alt="Plantadora Mecânica">
+            <div class="slide-caption">
+                <h3>Plantadora</h3>
+                <p>Máquina especializada no plantio mecanizado de cana-de-açúcar, garantindo precisão e eficiência.</p>
+            </div>
+        </div>
+
+        <div class="slide fade">
+            <img src="./imagens/colhedora 01.jpg" alt="Colhedora de Cana">
+            <div class="slide-caption">
+                <h3>Colhedora</h3>
+                <p>Equipamento de alta tecnologia para colheita mecanizada de cana-de-açúcar, aumentando produtividade e reduzindo custos.</p>
+            </div>
+        </div>
+
+        <button class="prev" onclick="trocarSlide(7)">❮</button>
+        <button class="next" onclick="trocarSlide(-7)">❯</button>
+
+    </div>
+
+    <p>Tudo sobre o mundo agro mecânizado na produtividade da cana de açucar</p>
+
+</main>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+<script>
+let index = 0;
+mostrar();
+
+function mostrar() {
+    let slides = document.getElementsByClassName("slide");
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    index++;
+    if (index > slides.length) { index = 1; }
+
+    slides[index - 1].style.display = "block";
+
+    setTimeout(mostrar, 3000);
+}
+
+function trocarSlide(n) {
+    index += n - 1;
+    mostrar();
+}
+</script>
+
+</body>
+</html>

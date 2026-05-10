@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA - Colheita de Solo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #a70e0e;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #a70e0e;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #a70e0e;
+            font-weight: bold;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        .galeria {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .foto-item {
+            max-width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #a70e0e;
+        }
+
+        .conteudo-colheita {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .conteudo-colheita img {
+            max-width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #a70e0e;
+        }
+
+        .conteudo-colheita .descricao-text {
+            flex: 1;
+            text-align: left;
+        }
+
+        .conteudo-colheita .descricao-text h3 {
+            color: #a70e0e;
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        .conteudo-colheita .descricao-text p {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .titulo-colheita {
+            color:#a70e0e;
+            border-bottom: 3px solid #a70e0e;
+            padding-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .conteudo-colheita {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+
+        .conteudo-colheita {
+            border-left: 5px solid #a70e0e;
+        }
+
+        .foto-item {
+            border: 2px solid #a70e0e;
+        }
+
+        .descricao {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>  
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html">Preparo de solo</a>
+    <a href="plantio_solo.html">Plantio de solo</a>
+    <a href="colheita_solo.html" class="active">Colheita de solo</a>
+    <a href="irrigacao_solo.html">Irrigação de solo</a>
+</nav>
+
+<main class="colheita-solo">
+    <h2 class="titulo-colheita">Colheita de Solo</h2>
+    
+    <!-- 1. MÁQUINA COLHEDORA -->
+    <div class="conteudo-colheita">
+        <img src="./imagensequipamentos/colhedora 01.jpg" alt="Colhedora" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Máquina Colhedora</h3>
+            <p>A colhedora é um equipamento fundamental no processo de colheita da cana-de-açúcar. Ela realiza a colheita mecanizada de forma eficiente, reduzindo custos operacionais e aumentando a produtividade. A máquina corta, limpa e descarrega a cana colhida automaticamente.</p>
+            <p>Com tecnologia avançada, as colhedoras modernas proporcionam melhor aproveitamento da matéria-prima e menor perda de produto durante o processo de colheita.</p>
+        </div>
+    </div>
+
+    <!-- 7. INTERIOR DA COLHEDORA -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/interiorcolhedora.jpg" alt="Interior da Colhedora" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Interior da Colhedora</h3>
+            <p>O interior da cabine de uma colhedora de cana-de-açúcar moderna (como a Case IH Austoft 9000 ou John Deere CH570/670) é projetado para alta ergonomia, conforto e automação. Inclui assento com múltiplas regulagens, ar-condicionado, isolamento acústico, alavanca multifuncional, monitores touchscreen de alta tecnologia para monitoramento em tempo real (AFS/GS3) e controles intuitivos para o operador.</p>
+        </div>
+    </div>
+
+    <!-- 2. COMPONENTES DA COLHEDORA -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/04.jpg" alt="Componentes da Colhedora" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Principais Componentes da Colhedora</h3>
+            <p><strong>Divisores de Linha:</strong> Separam e levantam a cana caída, direcionando-a para o centro da máquina.</p>
+            <p><strong>Cortador de Pontas:</strong> Corta o topo da cana (ponteira), reduzindo impurezas vegetais antes do corte da base.</p>
+            <p><strong>Corte de Base:</strong> Discos com facas na base da máquina que cortam a cana rente ao solo.</p>
+            <p><strong>Rolos Alimentadores:</strong> Transportam a cana cortada para dentro da máquina, alinhando-a.</p>
+            <p><strong>Picador:</strong> Fraciona os colmos de cana em pedaços menores (toletes).</p>
+        </div>
+    </div>
+
+    <!-- 3. SISTEMAS DA COLHEDORA -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/02.jpg" alt="Sistemas da Colhedora" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Sistemas e Funcionamento</h3>
+            <p><strong>Extrator Primário:</strong> Ventilador de alta rotação que remove a maior parte das impurezas (palha e terra) do material picado.</p>
+            <p><strong>Elevador:</strong> Transporta a cana picada e limpa do bojo até o veículo de transbordo.</p>
+            <p><strong>Extrator Secundário:</strong> Realiza uma limpeza final na cana enquanto ela é transportada pelo elevador.</p>
+            <p><strong>Sistema de Rodante:</strong> Proporciona estabilidade e tração, com as esteiras sendo comuns para reduzir a compactação do solo.</p>
+            <p><strong>Sistema Hidráulico:</strong> Composto por bombas que acionam os motores hidráulicos responsáveis pela rotação dos discos, ventiladores e movimentação.</p>
+        </div>
+    </div>
+
+    <!-- 4. TRANSPORTE DE CANA -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/03.jpg" alt="Transporte de Cana" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Transporte de Cana</h3>
+            <p>O transporte de cana-de-açúcar é uma operação logística intensa, focada na rapidez entre a colheita e a usina (média de 25 km) para evitar a perda de sacarose. Geralmente, usa-se um sistema de duas etapas: transbordo da colhedora para caminhões na fazenda, seguido por transporte em carretas tipo Rodotrem ou Treminhão até a indústria, muitas vezes usando estradas de terra.</p>
+        </div>
+    </div>
+
+    <!-- 5. TRATORES DE TRANSBORDO -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/trator 01.jpg" alt="Trator de Transbordo" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Tratores de Transbordo</h3>
+            <p>Tratores de transbordo são máquinas agrícolas potentes, geralmente acima de 150 cv, utilizadas para receber a colheita (principalmente cana-de-açúcar) diretamente da colhedora e transportá-la até o transporte rodoviário, maximizando a eficiência da colheita sem parar a operação.</p>
+            <p>Eles operam em conjunto com carretas transbordo e exigem alta capacidade de tração e pneus adequados para evitar compactação do solo.</p>
+        </div>
+    </div>
+
+    <!-- 6. CAMINHÃO TRANSBORDO -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/caminhao01.jpg" alt="Caminhão Transbordo" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Caminhão Transbordo</h3>
+            <p>O caminhão ou trator de transbordo de cana atua como um elo eficiente na colheita mecanizada, recebendo a cana picada diretamente da colhedora no campo e transferindo-a (transbordando) para caminhões maiores (Rodotrem/Tritrem) nas bordas do talhão.</p>
+            <p>Ele otimiza o tempo da colhedora, reduz a compactação do solo e aumenta a produtividade ao evitar que caminhões pesados entrem na lavoura.</p>
+        </div>
+    </div>
+
+    <!-- 7. CAMINHÃO RODOMUDA -->
+    <div class="conteudo-colheita">
+        <img src="./imagenscolhedora/rodomuda01.jpg" alt="Caminhão Rodomuda" class="imagem-colheita">
+        <div class="descricao-text">
+            <h3>Caminhão Rodomuda</h3>
+            <p>O caminhão rodomuda é uma combinação de veículos de carga (CVC) de alta capacidade, composta por um cavalo mecânico e dois ou mais semirreboques conectados por um dolly (um tipo de reboque auxiliar). Geralmente configurado com 9 eixos, ele transporta até 74 toneladas de peso bruto total (PBTC), sendo usado para cargas pesadas e de longa distância.</p>
+        </div>
+    </div>
+
+        </div>
+        </div>
+    </div>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+</body>
+</html>

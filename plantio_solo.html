@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRONOCANA - Plantio de Solo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #FF8C00;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #1f1d1d;
+            padding: 10px;
+            text-align: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 5px;
+            text-decoration: none;
+            padding: 10px 12px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            font-size: clamp(0.8em, 2vw, 1em);
+        }
+
+        nav a:hover {
+            background-color: #FF8C00;
+            transform: scale(1.05);
+        }
+
+        nav a.active {
+            background-color: #FF8C00;
+            font-weight: bold;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5em, 5vw, 2.5em);
+        }
+
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (min-width: 768px) {
+            main {
+                padding: 40px;
+            }
+        }
+
+        .galeria {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .fotos-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .foto-item {
+            max-width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #FF8C00;
+        }
+
+        .descricao {
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .conteudo-plantio {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 30px 0;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .conteudo-plantio img {
+            max-width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #FF8C00;
+        }
+
+        .conteudo-plantio .descricao-text {
+            flex: 1;
+            text-align: left;
+        }
+
+        .conteudo-plantio .descricao-text h3 {
+            color: #FF8C00;
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        .titulo-plantio {
+            color: #FF8C00;
+            border-bottom: 3px solid #FF8C00;
+            padding-bottom: 10px;
+        }
+
+        .conteudo-plantio .descricao-text p {
+            line-height: 1.6;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .conteudo-plantio {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+
+        .conteudo-plantio {
+            border-left: 5px solid #FF8C00;
+        }
+
+        .foto-item {
+            border: 2px solid #FF8C00;
+        }
+
+        footer {
+            background-color: #086a27;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GRONOCANA</h1>
+</header>
+
+<nav>
+    <a href="base.html">Início</a>
+    <a href="tratos_culturais.html">Tratos culturais</a>
+    <a href="preparo_solo.html">Preparo de solo</a>
+    <a href="plantio_solo.html" class="active">Plantio de solo</a>
+    <a href="colheita_solo.html">Colheita de solo</a>
+    <a href="irrigacao_solo.html">Irrigação de solo</a>
+</nav>
+
+<main class="plantio-solo">
+    <h2 class="titulo-plantio">Plantio de Solo</h2>
+    
+    <!-- 1. PLANTADORA MÁQUINA -->
+    <div class="conteudo-plantio">
+        <img src="./imagensplantadoras/plantadora.jpg" alt="Plantadora" class="imagem-plantio">
+        <div class="descricao-text">
+            <h3>Máquina Plantadora</h3>
+            <p>A plantadora é um equipamento essencial para o plantio mecanizado de mudas de cana-de-açúcar. Ela realiza o processo de forma automatizada e eficiente, economizando tempo e mão-de-obra. A máquina garante espaçamento uniforme e profundidade consistente das mudas, fatores críticos para o desenvolvimento adequado das plantas.</p>
+            <p>Com tecnologia avançada, as plantadoras modernas oferecem maior precisão, reduzem perdas de mudas e otimizam a densidade de plantio, aumentando significativamente a produtividade da lavoura.</p>
+        </div>
+    </div>
+
+    <!-- 2. PLANTADORA MODELO 02 -->
+    <div class="conteudo-plantio">
+        <img src="./imagensplantadoras/plantadora 02.jpg" alt="Plantadora Modelo 02" class="imagem-plantio">
+        <div class="descricao-text">
+            <h3>Plantadora Modelo Avançado</h3>
+            <p>Esta plantadora representa a evolução tecnológica no plantio de cana-de-açúcar. Equipada com sensores de profundidade e sistemas de distribuição de mudas mais precisos, ela oferece melhor controle do processo de plantio. O design robusto garante durabilidade e confiabilidade em diferentes condições de solo.</p>
+            <p>Ideal para grandes propriedades, esta máquina reduz custos operacionais mantendo excelente qualidade de plantio, sendo essencial para operações agrícolas modernas e eficientes.</p>
+        </div>
+    </div>
+
+    <!-- 3. PLANTIO COM CANA -->
+    <div class="conteudo-plantio">
+        <img src="./imagensplantadoras/plantio-cana-222-201296.webp" alt="Plantio em Andamento" class="imagem-plantio">
+        <div class="descricao-text">
+            <h3>Plantio em Andamento</h3>
+            <p>A imagem mostra o processo de plantio de cana-de-açúcar em operação. O plantio mecanizado cria sulcos regulares e distribui as mudas de forma uniforme, garantindo que cada planta tenha espaço adequado para crescimento. Este processo é muito mais rápido e preciso do que o plantio manual.</p>
+            <p>Com velocidade de operação otimizada e distribuição uniforme, o plantio mecanizado resulta em lavouras mais homogêneas, com plantas que crescem de forma equilibrada, maximizando a colheita final.</p>
+        </div>
+    </div>
+
+    <!-- 4. TRATOR COM PLANTADORA -->
+    <div class="conteudo-plantio">
+        <img src="./imagensplantadoras/trator com plantio 01.jpg" alt="Trator Acoplado com Plantadora" class="imagem-plantio">
+        <div class="descricao-text">
+            <h3>Trator Acoplado com Plantadora</h3>
+            <p>O trator é a máquina motora que fornece potência para o funcionamento da plantadora. O sistema de acoplamento (engate de três pontos) permite conexão segura e estável entre o trator e a plantadora, transmitindo toda a potência necessária para o trabalho.</p>
+            <p>A escolha do trator correto - com potência e torque adequados - é fundamental para o sucesso do plantio. Um conjunto trator + plantadora bem dimensionado garante operação eficiente, reduz consumo de combustível e aumenta a vida útil dos equipamentos.</p>
+        </div>
+    </div>
+
+    <!-- 5. TRATOR PLANTADORA -->
+    <div class="conteudo-plantio">
+        <img src="./imagensplantadoras/trator plantadora.jpeg" alt="Sistema Trator Plantadora" class="imagem-plantio">
+        <div class="descricao-text">
+            <h3>componentes da plantadora</h3>
+            <p>Discos e Sulcadores: Discos de corte (palha), discos duplos/côncavos (sulcador) e eixos.
+Dosadores de Semente: Mecanismos internos para precisão na distribuição.
+Rodas e Compactação: Rodas limitadoras de profundidade, cubos de roda e bandas de compactação.
+Condutores: Mangotes para sementes e adubo.
+Estrutura e Transmissão: Chassi, suportes de transmissão e manipulos.</p>
+</main>
+
+<footer>
+    <p>© 2026 - Gronocana</p>
+</footer>
+
+</body>
+</html>
